@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SMPN 12 Tangerang — Full Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+<style>
+    /* PAGE LOAD ANIMATION */
+body {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+body.loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESET */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Roboto, Arial;background:#f5f6f7;color:#222}
+:root{
+  --blue:#0b2540;
+  --accent:#ff4d2d;
+  --muted:#6c7a88;
+  --card:#fff;
+  --container:1200px;
+}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* TOP BAR */
+.topbar{background:#0b2540;color:#fff;font-size:13px;padding:6px 0}
+.topbar-inner{display:flex;justify-content:space-between;align-items:center}
+
+/* NAV */
+header{background:#fff;border-bottom:1px solid #eee}
+.nav-wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;color:var(--blue)}
+nav ul{list-style:none;display:flex;gap:20px}
+nav a{text-decoration:none;font-weight:600;color:#222}
+nav a:hover{color:var(--accent)}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:480px;
+  display:flex;
+  align-items:center;
+  color:#fff;
+}
+.hero .bg{
+  position:absolute;
+  inset:0;
+  background:url('sekolah-menengah-pertama-negeri-12-tangerang-1024x768.jpeg') center/cover no-repeat;
+  filter:brightness(.45);
+}
+.hero .content{position:relative;z-index:2;max-width:600px}
+.hero h1{font-family:Montserrat;font-size:48px;margin-bottom:10px}
+.hero p{color:#e4e4e4;margin-bottom:18px}
+
+/* FOOTER */
+footer{
+  background:#0b2540;
+  color:#d0e0ef;
+  padding:30px 0;
+  margin-top:40px;
+  font-size:14px;
+}
+footer .foot{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* ANIMATION */
+[data-aos]{transition:all .7s ease}
+</style>
+
+</head>
+<script>
+  window.addEventListener("load", function(){
+    document.body.classList.add("loaded");
+  });
+</script>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+<div class="wrap topbar-inner">
+  <div>+0215536708 • smpn12tng@gmail.com</div>
+  <div></div>
+</div>
+</div>
+
+<!-- NAV -->
+<header>
+<div class="wrap nav-wrap">
+  <div class="logo">
+    <img src="unnamed-removebg-preview.png" height="34">
+    SMPN 12 KOTA TANGERANG.
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="Profil.html">PROFIL</a></li>
+      <li><a href="Visi misi.html">VISI MISI</a></li>
+      <li><a href="Prestasi.html">PRESTASI</a></li>
+      <li><a href="Ekstrakulikuler.html">EKSTRAKULIKULER</a></li>
+      <li><a href="Tenaga pendidikan.html">TENAGA KEPENDIDIKAN</a></li>
+    </ul>
+  </nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="bg"></div>
+  <div class="wrap content" data-aos="fade-up">
+    <h1>SMP Negeri 12 Kota Tangerang</h1>
+    <p>Sportif Kreatif Inofativ</p>
+  </div>
+</section>
+
+<!-- ============================= -->
+<!--  PROFILE (GANTI VISI MISI)    -->
+<!-- ============================= -->
+
+<section class="profile-section" style="padding:60px 0; background:#fff;">
+  <div class="wrap" style="display:flex; gap:40px; align-items:flex-start;">
+
+    <!-- LEFT BOX — PROFIL TEKS -->
+    <div style="flex:1; background:#fff; padding:25px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,.07); font-size:15px; line-height:1.6;">
+      <h2 style="font-family:Montserrat; color:#0b2540; margin-bottom:15px;">PRESTASI</h2>
+
+      <p>-SMPN 12 Kota Tangerang mendapatkan penghargaan Adiwiyata Nasional — menunjukkan komitmen sekolah terhadap lingkungan dan pendidikan karakter.</p>
+      <br>
+      <p>-Dalam ajang olahraga/porseni, misalnya pada kompetisi tingkat pelajar di Kota Tangerang, SMPN 12 berhasil meraih peringkat 2 di cabang bola voli.</p>
+      <br>
+      <p>-Selain itu, sekolah mengaku telah meraih berbagai prestasi akademik dan non-akademik — meskipun detail lengkap nama-nama prestasi tidak semua dipublikasikan</p>
+      <br>
+      <p>Sekolah memiliki akreditasi “A”, yang menunjukkan standar kualitas pendidikan, sarana & prasarana, serta manajemen sekolah yang diakui resmi.</p>
+      <br>
+      <br>
+
+    
+    </div>
+
+    <!-- RIGHT BOX — FOTO KEPALA SEKOLAH -->
+    <div style="width:360px; background:#fff; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,.07); overflow:hidden;">
+      <img src="porseni.jpg" style="width:100%; height:auto;">
+      <div style="padding:18px; text-align:center;">
+        <h3 style="font-family:Montserrat; margin-bottom:4px;"></h3>
+        <p style="color:#ff4d2d; margin-bottom:12px;"></p>
+
+        <p style="font-size:14px; color:#444; line-height:1.5;">
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="wrap foot">
+  <div><strong>SMPN 12 KOTA TANGERANG</strong><br>Jl. Moch Toha KM 3,6 Periuk</div>
+  <div> Copyright © 2025 SMPN 12 KOTA TANGERANG All rights reserved.</div>
+</div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
